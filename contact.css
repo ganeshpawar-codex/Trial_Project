@@ -1,0 +1,112 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f4f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.section {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+
+h3 {
+    color: #333;
+    margin: 18px 0 12px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    color: white;
+}
+
+.b1 {
+    background: #2563eb;
+    width: 100%;
+}
+
+.b1:hover {
+    background: #1d4ed8;
+}
+
+form button[type="submit"]:not(.b1):not(.delete) {
+    background: #333;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 22px 0;
+}
+
+.contact {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.contact h3 {
+    margin: 0 0 8px;
+    color: #2563eb;
+}
+
+.contact p {
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.delete {
+    background: #dc2626;
+    padding: 8px 15px;
+}
+
+.delete:hover {
+    background: #b91c1c;
+}
